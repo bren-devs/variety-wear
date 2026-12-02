@@ -1,18 +1,25 @@
 /* styling html home page pt.2*/
 html,body{
-  background-color: #000000;
-  color: #c8a24a;
+  background-color:var(--black);
+  color: var(--white);
+  font-family: popp;
 }
-
+h1,h2,h3{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  letter-spacing: spacing 2px;
+}
 /*styling the home,shop,and contact navigation*/
 
 nav a:hover,
 nav a.active {
-  color: #c8a24a;
+  color: #000000;
   border-bottom: 3px solid #c8a24a;
+  background-color: #000000;
 }
 
 .button {
+   justify-content: right;
+  text-align: right;
   display: inline-block;
   background-color: #000000;
   color: #c8a24a;
@@ -21,7 +28,6 @@ nav a.active {
   padding: 12px 28px;
   border-radius: 30px;
   margin-top: 10px;
- 
 }
 .hero {               /*background image for the home screen*/
   min-height: 90vh;
@@ -191,6 +197,7 @@ nav a.active {
  .banner2{
   text-align: center;
   font-size:50px;
+  color:#c8a24a
  }
 
  .sstore {               /*background image for the home screen*/
