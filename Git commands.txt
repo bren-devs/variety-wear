@@ -1,0 +1,15 @@
+echo "# variety-wear" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/bren-devs/variety-wear.git
+git push -u origin main
+
+when making changes in the code to push it to github, use this commands	(NB:MUST KNOW!)
+ 
+1. git add .  (adds the files that you have made changes to github)
+
+2.git commit -m "updated the navigation system"
+
+3.git push origin main
